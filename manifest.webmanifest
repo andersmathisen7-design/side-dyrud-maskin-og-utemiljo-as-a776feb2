@@ -1,0 +1,25 @@
+{
+  "name": "Dyrud Maskin og Utemiljø AS",
+  "short_name": "Dyrud Maskin",
+  "description": "Dyrud Maskin og Utemiljø AS på Jaren tar grunnarbeid, betong og uteområder for private og offentlige oppdragsgivere på Østlandet.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2e6b3f",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
